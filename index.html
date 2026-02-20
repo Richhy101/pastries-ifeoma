@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IFEOMA PASTRIES</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>WELCOME TO <span>IFEOMA PASTRIES</span></h1>
+    <p>
+      Fresh cakes, puff-puff, eggrolls, chinchin and refreshing drinks made daily with love.
+      One taste and you're hooked.
+    </p>
+    <a href="#menu" class="cta">View Menu</a>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu-section">
+
+<h2>🍹 Drinks</h2>
+<div class="grid">
+
+  <div class="card reveal">
+    <img src="4.png" alt="Zobo">
+    <h3>Zobo</h3>
+    <p class="price">₦1500</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Zobo', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="6.png" alt="Tigernut">
+    <h3>Tigernut</h3>
+    <p class="price">₦1800</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Tigernut', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="1.png" alt="Smoothie">
+    <h3>Smoothie</h3>
+    <p class="price">₦2500</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Smoothie', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="3.png" alt="Yoghurt">
+    <h3>Yoghurt</h3>
+    <p class="price">₦2000</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Yoghurt', this)">Order</button>
+  </div>
+
+</div>
+
+<h2>🍩 Snacks</h2>
+<div class="grid">
+
+  <div class="card reveal">
+    <img src="2.png" alt="Chinchin">
+    <h3>Chinchin</h3>
+    <p class="price">₦1000</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Chinchin', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="5.png" alt="Cake">
+    <h3>Cake</h3>
+    <p class="price">₦3500</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Cake', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="8.png" alt="Small Chops">
+    <h3>Small Chops</h3>
+    <p class="price">₦4000</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Small Chops', this)">Order</button>
+  </div>
+
+  <div class="card reveal">
+    <img src="plantain.png" alt="Plantain Chips">
+    <h3>Plantain Chips</h3>
+    <p class="price">₦1200</p>
+    <input type="number" min="1" value="1" class="qty">
+    <button onclick="orderProduct('Plantain Chips', this)">Order</button>
+  </div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>What Customers Say</h2>
+
+  <div class="testimonial-grid">
+    <div class="testimonial reveal">
+      <p>“Their cake is unbelievably soft. I keep ordering weekly!”</p>
+      <h4>— Amaka ⭐⭐⭐⭐⭐</h4>
+    </div>
+
+    <div class="testimonial reveal">
+      <p>“The zobo is fresh and natural. No artificial taste!”</p>
+      <h4>— Chioma ⭐⭐⭐⭐⭐</h4>
+    </div>
+
+    <div class="testimonial reveal">
+      <p>“Small chops were perfectly fried and beautifully packed.”</p>
+      <h4>— Tolu ⭐⭐⭐⭐⭐</h4>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 IFEOMA PASTRIES | Crafted with ❤️
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/234XXXXXXXXXX" class="whatsapp-float" target="_blank">
+  💬
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
